@@ -149,6 +149,11 @@ module.exports = (sequelize) => {
         key: 'id',
       },
     },
+    alert_processed: {
+      type: DataTypes.BOOLEAN,
+      allowNull: false,
+      defaultValue: false,
+    },
   }, {
     tableName: 'weather_observationmeteo',
     timestamps: true, // This will manage created_at and updated_at

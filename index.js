@@ -10,6 +10,8 @@ app.use(express.json()); // For parsing application/json
 app.use(cors()); // Use cors middleware
 
 const weatherRoutes = require('./routes/weatherRoutes'); // Import weather routes
+require('./backgroundJobs'); // Import and start background jobs
+
 
 app.get('/', (req, res) => {
   res.send('Weather station backend is running!');
