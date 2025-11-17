@@ -18,6 +18,9 @@ yarn-error.log*
 # IDEs and editors
 .vscode/
 .idea/
+.zencode/settings/
+.vscode/settings.json
+.qodo
 
 # OS generated files
 .DS_Store
